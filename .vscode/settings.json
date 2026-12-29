@@ -1,0 +1,9 @@
+{
+  "search.exclude": {
+    "**/venv/**": true,
+    "**/.venv/**": true,
+    "**/__pycache__/**": true,
+    "**/.cgc/**": true,
+    "**/*.lock": true
+  }
+}

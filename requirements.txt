@@ -1,0 +1,11 @@
+codegraphcontext
+curl-cffi
+datasets
+huggingface-hub
+langchain-community
+langchain-core
+numpy
+prompt-toolkit
+requests
+sentence-transformers
+smolagents[mcp]

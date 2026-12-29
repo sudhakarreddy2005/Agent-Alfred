@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "codegraph": {
+      "type": "stdio",
+      "command": "${workspaceFolder}/venv/Scripts/cgc.exe",
+      "args": ["mcp", "start"]
+    }
+  }
+}
